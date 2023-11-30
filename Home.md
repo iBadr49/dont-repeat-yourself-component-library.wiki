@@ -1,11 +1,17 @@
 # Plantswap II
 
-[Analyse]()
+[Analyse](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/1.-Analyse)
 
-[Ontwerpen]()
+[Ontwerpen](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/2.-Ontwerpen)
 
-[Bouwen]()
+[Bouwen](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/3.-Bouwen)
 
-[Integreren]()
+[Integreren](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/4.-Integreren)
 
-[Testen]()
+[Testen](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/5.-Testen)
+
+
+***
+
+[Sprint review]()
+[Kampvuur sessie]()
