@@ -13,5 +13,6 @@
 
 ***
 
-[Sprint review]()
-[Kampvuur sessie]()
+[Sprint review](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/Sprint-review)
+
+[Kampvuur sessie](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/Kampvuur-sessie)
