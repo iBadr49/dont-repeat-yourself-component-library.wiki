@@ -1,4 +1,4 @@
-#  Plantswap \ Kampvuur sessie 
+#  Plantswap | Kampvuur sessie 
 
 - Gezamenlijke tips:
 
@@ -24,13 +24,13 @@ Standups na gehouden.
 ***
 
 
-##  Tips: 
+##  Tips
 - porbeer als je iets wil of iets niet naar wens is probeer dat gezamenlijk te zeggen.
 - Meer initiative nemen qua design.
 - Af en toe een actieve en geïnteresseerde houding hebben.
 - Dat je iedereen laat weten of er iets mis gaat dus in team kanaal even laten weten. 
 
-## Tops:
+## Tops
 - Beter in code geworden.
 - Geduld had met het wachten op een design.
 - Heel mooie eindresultaat uitgebracht.
