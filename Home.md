@@ -23,3 +23,7 @@
 [🔥 | Kampvuur sessie](https://github.com/iBadr49/dont-repeat-yourself-component-library/wiki/Kampvuur-sessie)
 
 
+***
+
+**_Original Repositories ->>>_** https://github.com/TimOosterveer/buurtcampus_oost_components
+
